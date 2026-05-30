@@ -1,14 +1,21 @@
 📊 Superstore Sales Analysis (Excel Project)
+
 📌 Overview
+
 
 This project is an Excel-based data analysis of the Superstore dataset, focusing on sales, profit, customers, products, and regional performance. The goal is to extract meaningful business insights and identify trends to improve decision-making.
 
+
 📁 Dataset
+
 
 The dataset contains retail transaction data including:
 
+
 Order details
+
 Sales and profit values
+
 Product categories and sub-categories
 Customer segments
 Regions and shipping modes
